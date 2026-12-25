@@ -7,3 +7,4 @@
 - App: http://localhost:3000
 - Prometheus: http://localhost:9090/targets
 - Grafana: http://localhost:3001
+CI/CD: GitHub Actions
